@@ -1,5 +1,7 @@
 # STATUS — mcp-knowledge-server
 
+**Goal:** A public, production-grade MCP server that shows depth in reliability, permissions and reproducibility.
+
 - **Track:** active · MCP depth (micro1 retry)
 - **Current focus:** shipped, public, CI green — the portfolio MCP artifact.
 - **Next action:** build the three depth areas from the micro1 feedback, in order —
